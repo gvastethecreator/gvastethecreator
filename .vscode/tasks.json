@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "✅ check",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File scripts/check-profile.ps1",
+      "problemMatcher": [],
+      "group": { "kind": "test", "isDefault": true }
+    },
+    {
+      "label": "🌐 profile",
+      "type": "shell",
+      "command": "Start-Process 'https://github.com/gvastethecreator'",
+      "problemMatcher": []
+    }
+  ]
+}

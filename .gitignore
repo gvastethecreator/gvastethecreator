@@ -1,0 +1,6 @@
+.scratch/
+.vscode/*
+!.vscode/tasks.json
+*.log
+.DS_Store
+Thumbs.db
