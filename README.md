@@ -1,5 +1,3 @@
-
-
 <p align="center">
   <a href="https://github.com/sponsors/gvastethecreator"><img alt="GitHub Sponsors" src="https://shieldcn.dev/badge/support-GitHub%20Sponsors-ea4aaa.svg?logo=githubsponsors&variant=branded&size=xs" /></a>
   <a href="https://ko-fi.com/gvaste"><img alt="Ko-fi" src="https://shieldcn.dev/badge/support-Ko--fi-ff5e5b.svg?logo=kofi&variant=secondary&size=xs" /></a>
@@ -34,7 +32,6 @@ I build creative software and local-first tools, take a look.
 - **Desktop:** [open.md](https://github.com/gvastethecreator/open.md), [Mimic](https://github.com/gvastethecreator/mimic), [Waller](https://github.com/gvastethecreator/waller), and [Knife](https://github.com/gvastethecreator/knife).
 - **Creative web:** [CSS Animation Playground](https://github.com/gvastethecreator/css-animation-playground), [Texture Genetics](https://github.com/gvastethecreator/texture-genetics), [Sprite Boy](https://github.com/gvastethecreator/sprite-boy), and [Easing Lab](https://github.com/gvastethecreator/easing-lab).
 - **Components:** [Waveform Component](https://github.com/gvastethecreator/waveform-component), [Folder Component](https://github.com/gvastethecreator/folder-component), and [Iso Grid Thing](https://github.com/gvastethecreator/iso-grid-thing).
-
 
 ## Support
 
