@@ -24,7 +24,7 @@ I build creative software and local-first tools, take a look.
 
 ## Agent skills
 
-- [Quality Obsessed](https://github.com/gvastethecreator/quality-obsessed) — persistent quality missions and honest verification.
+- [Quality Obsessed](https://github.com/gvastethecreator/quality-obsessed-skill) — persistent quality missions and honest verification.
 - [Ruthless Designer](https://github.com/gvastethecreator/ruthless-designer-skill) — distinctive interface creation and runtime visual critique.
 - [Improve UI](https://github.com/gvastethecreator/improve-ui-skill) — evidence-gated repair and auditing for existing interfaces.
 - [Spritesheet Expert](https://github.com/gvastethecreator/spritesheet-expert-skill) — production workflows for 2D game assets.
@@ -33,11 +33,11 @@ I build creative software and local-first tools, take a look.
 - [Page Pet](https://github.com/gvastethecreator/page-pet-skill) — full-character page pets with gaze tracking, reactions, and a local playground.
 - [Code Map](https://github.com/gvastethecreator/code-map-skill) — evidence-backed repository maps for agents and humans.
 
-Also: [Agent Ready](https://github.com/gvastethecreator/agent-ready), [Brainstormer](https://github.com/gvastethecreator/brainstormer), [Experience Design](https://github.com/gvastethecreator/experience-design), [Open Graph Creation](https://github.com/gvastethecreator/opengraph-creation), and [Simplify](https://github.com/gvastethecreator/simplify-skills).
+Also: [Agent Ready](https://github.com/gvastethecreator/agent-ready-skills), [Brainstormer](https://github.com/gvastethecreator/brainstormer-skill), [Experience Design](https://github.com/gvastethecreator/experience-design-skill), [Open Graph Creation](https://github.com/gvastethecreator/opengraph-creation-skill), and [Simplify](https://github.com/gvastethecreator/simplify-skills).
 
 ## More tools
 
-- **Desktop:** [open.md](https://github.com/gvastethecreator/open.md), [Mimic](https://github.com/gvastethecreator/mimic), [Knife](https://github.com/gvastethecreator/knife), [Icon Replacer](https://github.com/gvastethecreator/icon-replacer), [VDJ Manager](https://github.com/gvastethecreator/vdj-manager), and [Media Manager](https://github.com/gvastethecreator/media-manager).
+- **Desktop:** [open.md](https://github.com/gvastethecreator/open.md), [Mimic](https://github.com/gvastethecreator/mimic), [Icon Replacer](https://github.com/gvastethecreator/icon-replacer), [VDJ Manager](https://github.com/gvastethecreator/vdj-manager), and [Media Manager](https://github.com/gvastethecreator/media-manager).
 - **Creative web:** [CSS Animation Playground](https://github.com/gvastethecreator/css-animation-playground), [Texture Genetics](https://github.com/gvastethecreator/texture-genetics), [Sprite Boy](https://github.com/gvastethecreator/sprite-boy), [Easing Lab](https://github.com/gvastethecreator/easing-lab), [Matrix](https://github.com/gvastethecreator/matrix), [Game Music Composer](https://github.com/gvastethecreator/game-music-composer), and [MUGEN Web Sandbox](https://github.com/gvastethecreator/threejs-mugen).
 - **Components:** [Waveform Component](https://github.com/gvastethecreator/waveform-component), [Folder Component](https://github.com/gvastethecreator/folder-component), [Iso Grid Thing](https://github.com/gvastethecreator/iso-grid-thing), and [GLSL HUD](https://github.com/gvastethecreator/glsl-hud).
 - **Editor:** [Tasks](https://github.com/gvastethecreator/vscode-tasks), [Tag Mate](https://github.com/gvastethecreator/vscode-tag-mate), [Quick Diff](https://github.com/gvastethecreator/vscode-quick-diff), [Paste Image Next](https://github.com/gvastethecreator/vscode-paste-image-next), [open.md Preview](https://github.com/gvastethecreator/vscode-open-md-preview), [Quote Switcher](https://github.com/gvastethecreator/vscode-quote-switcher), [Annotations](https://github.com/gvastethecreator/vscode-code-annotations), and [ENV Lens](https://github.com/gvastethecreator/vscode-env-lens).
