@@ -110,8 +110,7 @@ $requiredFiles = @(
     ".github/FUNDING.yml",
     ".github/workflows/ci.yml",
     ".github/workflows/pages.yml",
-    "docs/index.html",
-    "docs/styles.css"
+    "docs/index.html"
 )
 foreach ($relativePath in $requiredFiles) {
     if (-not (Test-Path -LiteralPath (Join-Path $repoRoot $relativePath) -PathType Leaf)) {
@@ -119,20 +118,16 @@ foreach ($relativePath in $requiredFiles) {
     }
 }
 
-if ($loaded.Contains("README.md") -and $loaded.Contains("docs/index.html")) {
-    $readme = $loaded["README.md"]
+if ($loaded.Contains("docs/index.html")) {
     $site = $loaded["docs/index.html"]
-    Add-SetDifference "Selected work" (Get-RepoKeys (Get-MarkdownSection $readme "Selected work")) (Get-RepoKeys (Get-HtmlSection $site "work"))
-    Add-SetDifference "Agent skills" (Get-RepoKeys (Get-MarkdownSection $readme "Agent skills")) (Get-RepoKeys (Get-HtmlSection $site "skills"))
-
-    $workSection = Get-HtmlSection $site "work"
-    $articleCount = [regex]::Matches($workSection, "<article\b").Count
-    $eyebrow = [regex]::Match($workSection, "Selected work · 01–(\d+)")
-    if (-not $eyebrow.Success) {
-        $failures.Add("docs/index.html work section is missing its Selected work count")
+    if ($site -notmatch '<meta[^>]+http-equiv="refresh"[^>]+url=https://gvaste\.dev/') {
+        $failures.Add("docs/index.html is missing the meta refresh redirect to https://gvaste.dev/")
     }
-    elseif ([int]$eyebrow.Groups[1].Value -ne $articleCount) {
-        $failures.Add("docs/index.html says 01–$($eyebrow.Groups[1].Value) but lists $articleCount projects")
+    if ($site -notmatch '<link[^>]+rel="canonical"[^>]+href="https://gvaste\.dev/"') {
+        $failures.Add("docs/index.html is missing the canonical link to https://gvaste.dev/")
+    }
+    if ($site -notmatch '<a[^>]+href="https://gvaste\.dev/"') {
+        $failures.Add("docs/index.html is missing a visible link to https://gvaste.dev/")
     }
 }
 
