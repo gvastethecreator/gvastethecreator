@@ -18,7 +18,6 @@ Product, design, art, music, games, and tools. Everything below lives with scree
 | [Texture Genetics](https://textures.gvaste.dev/) | Procedural textures and animated materials exported as PBR maps. | [Live](https://textures.gvaste.dev/) |
 | [Game Music Composer](https://github.com/gvastethecreator/game-music-composer) | Writes instrumental game music you can play and export as MIDI or audio. | [Live](https://gvastethecreator.github.io/game-music-composer/) |
 | [ComfyUI NTSC-RS](https://github.com/gvastethecreator/comfyui-ntsc-rs) | Ten ComfyUI nodes for VHS, CRT, and NTSC artifacts in Rust. | [Site](https://gvastethecreator.github.io/comfyui-ntsc-rs/) |
-| [Media Manager](https://github.com/gvastethecreator/media-manager) | Indexes images, video, audio, 3D models, and notes in place. | [Site](https://gvastethecreator.github.io/media-manager/) |
 | [CSS Animation Playground](https://github.com/gvastethecreator/css-animation-playground) | 3D timeline animations previewed in CSS or Three.js. | [Live](https://gvastethecreator.github.io/css-animation-playground/) |
 | [the-grids](https://grids.gvaste.dev/) | Isometric and flat image grid layouts ready to export. | [Live](https://grids.gvaste.dev/) |
 | [the-easing](https://easing.gvaste.dev/) | Compare motion curves across CSS, GSAP, Motion, Anime.js, and Three.js. | [Live](https://easing.gvaste.dev/) |
@@ -65,9 +64,7 @@ Product, design, art, music, games, and tools. Everything below lives with scree
 
 - [Rollercoaster Bench](https://github.com/gvastethecreator/rollercoaster-bench) ([live](https://benchmark.gvaste.dev)) — coding models build a rollercoaster in one HTML file.
 - [Matrix](https://github.com/gvastethecreator/matrix) ([live](https://gvastethecreator.github.io/matrix/)) — digital rain editor with WebGPU, WebGL2, and HTML export.
-- [Cozy Rooms](https://github.com/gvastethecreator/cozy-rooms-prototype) — temporary 3D rooms for humans and AI agents.
 - [the-folders](https://folders.gvaste.dev/) — the same animated folder in GSAP, Motion, Anime.js, CSS, and WAAPI.
-- [Prototype Vault](https://github.com/gvastethecreator/prototype-vault) ([live](https://gvastethecreator.github.io/prototype-vault/)) — finds and previews prototype folders made by agents.
 
 ## VS Code extensions
 
@@ -77,6 +74,6 @@ Product, design, art, music, games, and tools. Everything below lives with scree
 - [Tag Mate](https://github.com/gvastethecreator/vscode-tag-mate) — rename, select, wrap, and remove paired HTML tags together.
 - [Quote Switcher](https://github.com/gvastethecreator/vscode-quote-switcher) — cycle string quote styles without changing the value.
 - [Launch Tasks](https://github.com/gvastethecreator/vscode-tasks) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=gvastethecreator.launch-tasks)) — run workspace tasks from status bar buttons.
-- [ENV Lens](https://github.com/gvastethecreator/vscode-env-lens) — check and compare `.env` files without exposing values.
-- [Quick Diff](https://github.com/gvastethecreator/vscode-quick-diff) — diff selections, files, and the clipboard inside VS Code.
+- [Env Roll Call](https://github.com/gvastethecreator/vscode-env-roll-call) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=gvastethecreator.env-roll-call)) — check and compare `.env` files without exposing values.
+- [Diff This](https://github.com/gvastethecreator/vscode-diff-this) ([Marketplace](https://marketplace.visualstudio.com/items?itemName=gvastethecreator.diff-this)) — diff selections, files, and the clipboard inside VS Code.
 - [open.md Preview](https://github.com/gvastethecreator/vscode-open-md-preview) — calmer side-by-side Markdown preview.
