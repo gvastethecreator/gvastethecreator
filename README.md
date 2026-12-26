@@ -20,8 +20,8 @@ Product, design, art, music, games, and tools. Everything below lives with scree
 | [ComfyUI NTSC-RS](https://github.com/gvastethecreator/comfyui-ntsc-rs) | Ten ComfyUI nodes for VHS, CRT, and NTSC artifacts in Rust. | [Site](https://gvastethecreator.github.io/comfyui-ntsc-rs/) |
 | [Media Manager](https://github.com/gvastethecreator/media-manager) | Indexes images, video, audio, 3D models, and notes in place. | [Site](https://gvastethecreator.github.io/media-manager/) |
 | [CSS Animation Playground](https://github.com/gvastethecreator/css-animation-playground) | 3D timeline animations previewed in CSS or Three.js. | [Live](https://gvastethecreator.github.io/css-animation-playground/) |
-| [Iso Grid Thing](https://github.com/gvastethecreator/iso-grid-thing) | Isometric and flat image grid layouts ready to export. | [Live](https://gvastethecreator.github.io/iso-grid-thing/) |
-| [Easing Lab](https://github.com/gvastethecreator/easing-lab) | Compare motion curves across CSS, GSAP, Motion, Anime.js, and Three.js. | [Live](https://gvastethecreator.github.io/easing-lab/) |
+| [the-grids](https://grids.gvaste.dev/) | Isometric and flat image grid layouts ready to export. | [Live](https://grids.gvaste.dev/) |
+| [the-easing](https://easing.gvaste.dev/) | Compare motion curves across CSS, GSAP, Motion, Anime.js, and Three.js. | [Live](https://easing.gvaste.dev/) |
 
 ## Games
 
@@ -66,7 +66,7 @@ Product, design, art, music, games, and tools. Everything below lives with scree
 - [Rollercoaster Bench](https://github.com/gvastethecreator/rollercoaster-bench) ([live](https://benchmark.gvaste.dev)) — coding models build a rollercoaster in one HTML file.
 - [Matrix](https://github.com/gvastethecreator/matrix) ([live](https://gvastethecreator.github.io/matrix/)) — digital rain editor with WebGPU, WebGL2, and HTML export.
 - [Cozy Rooms](https://github.com/gvastethecreator/cozy-rooms-prototype) — temporary 3D rooms for humans and AI agents.
-- [Folder Component](https://github.com/gvastethecreator/folder-component) ([live](https://gvastethecreator.github.io/folder-component/)) — the same animated folder in GSAP, Motion, Anime.js, CSS, and WAAPI.
+- [the-folders](https://folders.gvaste.dev/) — the same animated folder in GSAP, Motion, Anime.js, CSS, and WAAPI.
 - [Prototype Vault](https://github.com/gvastethecreator/prototype-vault) ([live](https://gvastethecreator.github.io/prototype-vault/)) — finds and previews prototype folders made by agents.
 
 ## VS Code extensions
