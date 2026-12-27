@@ -21,6 +21,7 @@ Product, design, art, music, games, and tools. Everything below lives with scree
 | [CSS Animation Playground](https://github.com/gvastethecreator/css-animation-playground) | 3D timeline animations previewed in CSS or Three.js. | [Live](https://gvastethecreator.github.io/css-animation-playground/) |
 | [the-grids](https://grids.gvaste.dev/) | Isometric and flat image grid layouts ready to export. | [Live](https://grids.gvaste.dev/) |
 | [the-easing](https://easing.gvaste.dev/) | Compare motion curves across CSS, GSAP, Motion, Anime.js, and Three.js. | [Live](https://easing.gvaste.dev/) |
+| [the-kit](https://github.com/gvastethecreator/the-kit) | 67 React components in a real product. Take it apart and install the source of the pieces you want. | [Site](https://ui.gvaste.dev/) |
 
 ## Games
 
